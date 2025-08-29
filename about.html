@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <title>about page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <div class="admission-hero">
+     <div class="navbar">
+    <a href="about.html">About</a>
+    <a href="admission.html">Admissions</a>
+    <a href="Academics.html">Academics</a>
+    <img src="image/logo.png" alt="Logo">
+    <a href="reserch.html">Research</a>
+
+    <div class="dropdown">
+      <a href="#" onclick="toggleDropdown(event)">Pages ▾</a>
+      <div class="dropdown-content">
+        <a href="login.html">LogIn</a>
+        <a href="sign.html">Sign Up</a>
+      </div>
+    </div>
+
+    <a href="contact.html">Contact</a>
+  </div>
+
+    <div class="hero-text">
+      <h1> About</h1>
+
+      <div class="hero-buttons">
+        <button>LEARN MORE</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="about">
+    <div style="flex: 1;">
+      <h2>What we are</h2>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+        industry's
+        standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it
+        to make a
+        <br> type specimen book. It has survived not only five centuries.
+
+        It has survived not only five centuries, but also the leap into electronic typesetting,
+      </p>
+      <button>VIEW ALL COURSE</button>
+    </div>
+    <div class="welcome-img">
+      <img src="image/welcome-img.jpg" alt="">
+    </div>
+  </div>
+
+
+
+
+  <div class="testimonial-container">
+    <div class="testimonial-title">Our Students Says</div>
+    <i class="bi bi-quote"></i>
+
+
+    <div class="testimonial-slide">
+      <p class="testimonial-quote"> <i class="bi bi-quote"></i>Lorem Ipsum has been the industry’s standard dummy text
+        ever since the 1500s,
+        when an unknown printer took a galley of type and scrambled it to make a type specimen book.<i
+          class="bi bi-quote" style="display:inline-block; transform: rotate(180deg);"></i></p>
+      <div class="testimonial-profile">
+        <img src="image/testi-img.jpg" alt="Student">
+        <div>
+          <div class="name">Student Name</div>
+          <div class="role">Top rank Holder</div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="testimonial-slide">
+      <p class="testimonial-quote"><i class="bi bi-quote"></i>This course really helped me to improve my skills.
+        The mentors are amazing and the content is very practical.<i class="bi bi-quote"
+          style="display:inline-block; transform: rotate(180deg);"></i></p>
+      <div class="testimonial-profile">
+     <img src="image/testi-img.jpg" alt="Student">
+        <div>
+          <div class="name">Another Student</div>
+          <div class="role">University Topper</div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="testimonial-slide">
+      <p class="testimonial-quote"><i class="bi bi-quote"></i>The best learning platform! Highly recommend to anyone
+        who wants to upgrade their knowledge and career.<i class="bi bi-quote"
+          style="display:inline-block; transform: rotate(180deg);"></i></p>
+      <div class="testimonial-profile">
+       <img src="image/testi-img.jpg" alt="Student">
+        <div>
+          <div class="name">New Student</div>
+          <div class="role">Gold Medalist</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </div>
+
+  <div class="chart">
+  <div class="chart-box"><img src="image/chart-icon_1.png" alt="">
+    <div><span class="counter" data-target="39">0</span>
+      <p>Teachers</p>
+    </div>
+  </div>
+  <div class="chart-box"><img src="image/chart-icon_2.png" alt="">
+    <div><span class="counter" data-target="1200">0</span>
+      <p>Students</p>
+    </div>
+  </div>
+  <div class="chart-box"><img src="image/chart-icon_3.png" alt="">
+    <div><span class="counter" data-target="25">0</span>
+      <p>Courses</p>
+    </div>
+  </div>
+  <div class="chart-box"><img src="image/chart-icon_4.png" alt="">
+    <div><span class="counter" data-target="10">0</span>
+      <p>Awards</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+  <section class="teachers-section">
+    <h2>Our Teachers</h2>
+    <div class="teachers-grid">
+
+      <div class="teacher-card">
+        <img src="image/our-teachers_01.jpg" alt="Alexander Bennett">
+        <div class="teacher-info">
+          <h3>Alexander Bennett</h3>
+          <p>PhD, Medical Sciences</p>
+          <p><strong>Syllabus:</strong> Physics, Chemistry & Biology</p>
+          <div class="teacher-social">
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="teacher-card">
+        <img src="image/our-teachers_02.jpg" alt="Melissa Baker">
+        <div class="teacher-info">
+          <h3>Melissa Baker</h3>
+          <p>MBA, PhD</p>
+          <p><strong>Syllabus:</strong> Economics, Marketing </p>
+          <div class="teacher-social">
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="teacher-card">
+        <img src="image/our-teachers_03.jpg" alt="Charles Murphy">
+        <div class="teacher-info">
+          <h3>Charles Murphy</h3>
+          <p>MFA, PhD</p>
+          <p><strong>Syllabus:</strong> English, Language & Arts</p>
+          <div class="teacher-social">
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="teacher-card">
+        <img src="image/our-teachers_04.jpg" alt="Raymond Salazar">
+        <div class="teacher-info">
+          <h3>Raymond Salazar</h3>
+          <p>MCA, PhD</p>
+          <p><strong>Syllabus:</strong> Computer Science, Astronomy </p>
+          <div class="teacher-social">
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="newsletter">
+      <h2>Newsletter</h2>
+      <input type="email" placeholder="Enter your email">
+      <button>SUBSCRIBE</button>
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        <img src="image/footer-logo.png" alt="">
+        <p>2016 © copyright <br> All rights reserved.</p>
+      </div>
+      <div>
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="Academics.html">Academics</a></li>
+          <li><a href="reserch.html">Research</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="Contact">
+        <h3>Contact us</h3>
+        <p>Unisco university Albany,NY,USA.11001</p>
+        <p>Email: info@unisco.com<br>Phone: +91 555668 986</p>
+        <div class="social-icons">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-linkedin"></i>
+          <i class="bi bi-twitter"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script >
+
+
+// ............................... home page js ............................... 
+
+  if (performance.navigation.type === 1) {
+    if (!window.location.pathname.endsWith("web.html") && !window.location.pathname.endsWith("/")) {
+      window.location.href = "web.html";
+    }
+  }
+
+//   .......................... slider  js ..................................... 
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("testimonial-slide");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) { slideIndex = 1 }
+      if (n < 1) { slideIndex = slides.length }
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+    }
+
+
+    setInterval(() => { plusSlides(1); }, 5000);
+
+  
+
+
+    // ........navbar js............................
+     function toggleDropdown(event) {
+      event.preventDefault();
+      const dropdown = event.target.parentElement;
+      dropdown.classList.toggle("active");
+    }
+
+   
+    document.addEventListener("click", function(e) {
+      const dropdowns = document.querySelectorAll(".dropdown");
+      dropdowns.forEach(drop => {
+        if (!drop.contains(e.target)) {
+          drop.classList.remove("active");
+        }
+      });
+    });
+
+
+// ................................. couting section js ....................... 
+
+document.addEventListener("DOMContentLoaded", () => {
+  const counters = document.querySelectorAll('.counter');
+  const speed = 40;
+
+  function runCounter(counter) {
+    const target = +counter.getAttribute('data-target');
+    let count = 0;
+    counter.innerText = count;
+
+    const increment = target / speed;
+
+    function updateCount() {
+      count = +counter.innerText;
+      if (count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCount, 30);
+      } else {
+        counter.innerText = target;
+      }
+    }
+
+    updateCount();
+  }
+
+  const chartSection = document.querySelector('.chart');
+  let inView = false;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !inView) {
+        counters.forEach(counter => runCounter(counter));
+        inView = true;
+      } else if (!entry.isIntersecting && inView) {
+         
+        counters.forEach(counter => counter.innerText = "0");
+        inView = false;
+      }
+    });
+  }, { threshold: 0.3 });
+
+  if (chartSection) {
+    observer.observe(chartSection);
+  }
+});
+
+  </script>
+
+
+
+
+</body>
+
+</html>
