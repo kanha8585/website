@@ -12,23 +12,23 @@
 <body>
 
   <div class="admission-hero">
-     <div class="navbar">
-    <a href="about.html">About</a>
-    <a href="admission.html">Admissions</a>
-    <a href="Academics.html">Academics</a>
-    <img src="image/logo.png" alt="Logo">
-    <a href="reserch.html">Research</a>
+    <div class="navbar">
+      <a href="about.html">About</a>
+      <a href="admission.html">Admissions</a>
+      <a href="Academics.html">Academics</a>
+      <img src="image/logo.png" alt="Logo">
+      <a href="reserch.html">Research</a>
 
-    <div class="dropdown">
-      <a href="#" onclick="toggleDropdown(event)">Pages ▾</a>
-      <div class="dropdown-content">
-        <a href="login.html">LogIn</a>
-        <a href="sign.html">Sign Up</a>
+      <div class="dropdown">
+        <a href="#" onclick="toggleDropdown(event)">Pages ▾</a>
+        <div class="dropdown-content">
+          <a href="login.html">LogIn</a>
+          <a href="sign.html">Sign Up</a>
+        </div>
       </div>
-    </div>
 
-    <a href="contact.html">Contact</a>
-  </div>
+      <a href="contact.html">Contact</a>
+    </div>
 
     <div class="hero-text">
       <h1> Admissions</h1>
@@ -38,10 +38,15 @@
       </div>
     </div>
   </div>
+
+
+  <div class="">
+    <button id="backtotop"> ↑</button>
+  </div>
   <div class="wrap">
 
     <div class="admission-card" role="region" aria-label="Admission rules section">
-      
+
 
       <div class="main">
         <div class="content">
@@ -57,10 +62,12 @@
       </div>
 
       <aside class="side-list" aria-label="Quick points">
-        <div class="item1"> <p> Donec molestie felis eget justo pellentesque</p>
-        <p> hasellus et justo sit amet nulla fringilla semper</p>
-        <p> Nam vitae ligula at risus posuere laoreet</p>
-        <p> Mauris tempor ex id sapien tincidunt porta</p></div>
+        <div class="item1">
+          <p> Donec molestie felis eget justo pellentesque</p>
+          <p> hasellus et justo sit amet nulla fringilla semper</p>
+          <p> Nam vitae ligula at risus posuere laoreet</p>
+          <p> Mauris tempor ex id sapien tincidunt porta</p>
+        </div>
       </aside>
     </div>
   </div>
@@ -173,32 +180,58 @@
         <p>Unisco university Albany,NY,USA.11001</p>
         <p>Email: info@unisco.com<br>Phone: +91 555668 986</p>
         <div class="social-icons">
-          <i class="bi bi-facebook"></i>
-          <i class="bi bi-linkedin"></i>
-          <i class="bi bi-twitter"></i>
+          <div class="fb">
+            <i class="bi bi-facebook"></i>
+          </div>
+          <div class="link">
+            <i class="bi bi-linkedin"></i>
+          </div>
+          <div class="twt">
+            <i class="bi bi-twitter"></i>
+          </div>
         </div>
       </div>
     </div>
   </footer>
-<script>
+  <script>
 
-  // ............................... home page js ............................... 
+    // ............................... home page js ............................... 
 
-  if (performance.navigation.type === 1) {
-    if (!window.location.pathname.endsWith("web.html") && !window.location.pathname.endsWith("/")) {
-      window.location.href = "web.html";
+    if (performance.navigation.type === 1) {
+      if (!window.location.pathname.endsWith("index.html") && !window.location.pathname.endsWith("/")) {
+        window.location.href = "index.html";
+      }
     }
-  }
 
-//   .......................... dropdown js ..................................... 
-   function toggleDropdown(event) {
+
+    // .......................................back-To-Top-Botton...................................//
+
+    const backToTopBtn = document.getElementById("backtotop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 200) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+
+    //   .......................... dropdown js ..................................... 
+    function toggleDropdown(event) {
       event.preventDefault();
       const dropdown = event.target.parentElement;
       dropdown.classList.toggle("active");
     }
 
-   
-    document.addEventListener("click", function(e) {
+
+    document.addEventListener("click", function (e) {
       const dropdowns = document.querySelectorAll(".dropdown");
       dropdowns.forEach(drop => {
         if (!drop.contains(e.target)) {
@@ -207,7 +240,7 @@
       });
     });
 
-</script>
+  </script>
 </body>
 
 </html>

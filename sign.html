@@ -2,86 +2,90 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="style.css">
-    <title>sign page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>sign page</title>
 </head>
 
 <body>
-    <div class="hero-login">
-        <div class="navbar">
-            <a href="about.html">About</a>
-            <a href="admission.html">Admissions</a>
-            <a href="Academics.html">Academics</a>
-            <img src="image/logo.png" alt="Logo">
-            <a href="reserch.html">Research</a>
+  <div class="hero-login">
+    <div class="navbar">
+      <a href="about.html">About</a>
+      <a href="admission.html">Admissions</a>
+      <a href="Academics.html">Academics</a>
+      <img src="image/logo.png" alt="Logo">
+      <a href="reserch.html">Research</a>
 
-            <div class="dropdown">
-                <a href="#" onclick="toggleDropdown(event)">Pages ▾</a>
-                <div class="dropdown-content">
-                    <a href="login.html">Login In </a>
-                    <a href="sign.html">Sign In</a>
-                </div>
-            </div>
-            <a href="contact.html">Contact</a>
+      <div class="dropdown">
+        <a href="#" onclick="toggleDropdown(event)">Pages ▾</a>
+        <div class="dropdown-content">
+          <a href="login.html">Login In </a>
+          <a href="sign.html">Sign In</a>
         </div>
-        <div class="hero-text">
-            <h1>Sign UP</h1>
-            <button>LEARN MORE</button>
-        </div>
-
+      </div>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="hero-text">
+      <h1>Sign UP</h1>
+      <button>LEARN MORE</button>
     </div>
 
+  </div>
 
-    <div class="signup">
-        <h2>Sign Up</h2>
-        <form id="signupForm">
-            <input type="text" placeholder="First Name" required>
-            <input type="text" placeholder="Last Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <input type="email" placeholder="Re-enter Email" required>
-            <input type="password" placeholder="New Password" required>
+  <div class="">
+    <button id="backtotop"> ↑</button>
+  </div>
 
 
-            <label>Birth Date</label>
-            <div class="month">
-                <select required>
-                    <option value="">Month</option>
-                    <option>Jan</option>
-                    <option>Feb</option>
-                    <option>Mar</option>
-                    <option>Apr</option>
-                    <option>May</option>
-                    <option>Jun</option>
-                    <option>Jul</option>
-                    <option>Aug</option>
-                    <option>Sep</option>
-                    <option>Oct</option>
-                    <option>Nov</option>
-                    <option>Dec</option>
-                </select>
-                <select id="daySelect" required>
-                    <option value="">Day</option>
-                </select>
-                <select required>
-                    <option value="">Year</option>
-
-                </select>
-            </div>
+  <div class="signup">
+    <h2>Sign Up</h2>
+    <form id="signupForm">
+      <input type="text" placeholder="First Name" required>
+      <input type="text" placeholder="Last Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="email" placeholder="Re-enter Email" required>
+      <input type="password" placeholder="New Password" required>
 
 
-            <div class="gender">
-                <label><input type="radio" name="gender" required> Male</label>
-                <label><input type="radio" name="gender"> Female</label>
-            </div>
+      <label>Birth Date</label>
+      <div class="month">
+        <select required>
+          <option value="">Month</option>
+          <option>Jan</option>
+          <option>Feb</option>
+          <option>Mar</option>
+          <option>Apr</option>
+          <option>May</option>
+          <option>Jun</option>
+          <option>Jul</option>
+          <option>Aug</option>
+          <option>Sep</option>
+          <option>Oct</option>
+          <option>Nov</option>
+          <option>Dec</option>
+        </select>
+        <select id="daySelect" required>
+          <option value="">Day</option>
+        </select>
+        <select required>
+          <option value="">Year</option>
 
-            <button type="submit">Sign Up</button>
-        </form>
-    </div>
+        </select>
+      </div>
 
-      <footer>
+
+      <div class="gender">
+        <label><input type="radio" name="gender" required> Male</label>
+        <label><input type="radio" name="gender"> Female</label>
+      </div>
+
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+  <footer>
     <div class="newsletter">
       <h2>Newsletter</h2>
       <input type="email" placeholder="Enter your email">
@@ -108,9 +112,15 @@
         <p>Unisco university Albany,NY,USA.11001</p>
         <p>Email: info@unisco.com<br>Phone: +91 555668 986</p>
         <div class="social-icons">
-          <i class="bi bi-facebook"></i>
-          <i class="bi bi-linkedin"></i>
-          <i class="bi bi-twitter"></i>
+          <div class="fb">
+            <i class="bi bi-facebook"></i>
+          </div>
+          <div class="link">
+            <i class="bi bi-linkedin"></i>
+          </div>
+          <div class="twt">
+            <i class="bi bi-twitter"></i>
+          </div>
         </div>
       </div>
     </div>
@@ -118,63 +128,80 @@
 
 
 
-    <script>
+  <script>
 
-        // ............................... home page js ............................... 
+    // ............................... home page js ............................... 
 
-  if (performance.navigation.type === 1) {
-    if (!window.location.pathname.endsWith("web.html") && !window.location.pathname.endsWith("/")) {
-      window.location.href = "web.html";
+    if (performance.navigation.type === 1) {
+      if (!window.location.pathname.endsWith("index.html") && !window.location.pathname.endsWith("/")) {
+        window.location.href = "index.html";
+      }
     }
-  }
+    // .......................................back-To-Top-Botton...................................//
 
-//   .......................... dropdown js ..................................... 
-        function toggleDropdown(event) {
-            event.preventDefault();
-            const dropdown = event.target.parentElement;
-            dropdown.classList.toggle("active");
+    const backToTopBtn = document.getElementById("backtotop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 200) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    });
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+    //   .......................... dropdown js ..................................... 
+    function toggleDropdown(event) {
+      event.preventDefault();
+      const dropdown = event.target.parentElement;
+      dropdown.classList.toggle("active");
+    }
+
+
+    document.addEventListener("click", function (e) {
+      const dropdowns = document.querySelectorAll(".dropdown");
+      dropdowns.forEach(drop => {
+        if (!drop.contains(e.target)) {
+          drop.classList.remove("active");
         }
+      });
+    });
 
-
-        document.addEventListener("click", function (e) {
-            const dropdowns = document.querySelectorAll(".dropdown");
-            dropdowns.forEach(drop => {
-                if (!drop.contains(e.target)) {
-                    drop.classList.remove("active");
-                }
-            });
-        });
-
-        //  ............................... sign up input ............................ 
+    //  ............................... sign up input ............................ 
 
 
 
-        const form = document.getElementById("signupForm");
+    const form = document.getElementById("signupForm");
 
-        form.addEventListener("submit", function (e) {
-            e.preventDefault();
-            alert("Sign Up Successful!");
-            form.reset();
-        });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Sign Up Successful!");
+      form.reset();
+    });
 
-        //  ................ day year js ............................... 
-        const yearSelect = document.querySelector('select[required]:nth-of-type(3)');
-        for (let y = 2024; y >= 1950; y--) {
-            const option = document.createElement('option');
-            option.value = y;
-            option.textContent = y;
-            yearSelect.appendChild(option);
-        }
+    //  ................ day year js ............................... 
+    const yearSelect = document.querySelector('select[required]:nth-of-type(3)');
+    for (let y = 2024; y >= 1950; y--) {
+      const option = document.createElement('option');
+      option.value = y;
+      option.textContent = y;
+      yearSelect.appendChild(option);
+    }
 
 
-        const daySelect = document.getElementById('daySelect');
-        for (let d = 1; d <= 31; d++) {
-            const option = document.createElement('option');
-            option.value = d;
-            option.textContent = d;
-            daySelect.appendChild(option);
-        }
-    </script>
+    const daySelect = document.getElementById('daySelect');
+    for (let d = 1; d <= 31; d++) {
+      const option = document.createElement('option');
+      option.value = d;
+      option.textContent = d;
+      daySelect.appendChild(option);
+    }
+  </script>
 </body>
 
 </html>
